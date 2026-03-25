@@ -1,0 +1,7 @@
+2026-03-25T14:20:05.239+05:30  INFO 16316 --- [vishnu] [main] com.springboot.DemoApplication           : Starting DemoApplication using Java 21.0.9 with PID 16316 (C:\Users\setti\OneDrive\Desktop\Demo (1)\Demo\target\classes started by setti in C:\Users\setti\OneDrive\Desktop\Demo (1)\Demo)
+2026-03-25T14:20:05.241+05:30  INFO 16316 --- [vishnu] [main] com.springboot.DemoApplication           : The following 1 profile is active: "prod"
+2026-03-25T14:20:05.530+05:30  INFO 16316 --- [vishnu] [main] com.springboot.DemoApplication           : Started DemoApplication in 0.736 seconds (process running for 1.066)
+2026-03-25T14:20:05.532+05:30  INFO 16316 --- [vishnu] [main] com.springboot.DemoApplication           : My program is Started......
+2026-03-25T14:20:05.534+05:30  INFO 16316 --- [vishnu] [main] com.springboot.DemoApplication           : Enter Student Regno
+2026-03-25T14:20:19.690+05:30  INFO 16316 --- [vishnu] [main] com.springboot.DemoApplication           : My regno is 7
+2026-03-25T14:20:19.690+05:30  INFO 16316 --- [vishnu] [main] com.springboot.DemoApplication           : My program is Ended.....
